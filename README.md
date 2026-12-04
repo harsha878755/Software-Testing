@@ -1,4 +1,4 @@
-# CampusPe – Software Testing Project
+# Software Testing Project
 
 ## Project Overview
 This repository contains the Software Testing for CampusPe Technologies Pvt. Ltd.
@@ -75,5 +75,3 @@ Authorized APIs will be tested for response codes, input validation, error handl
 A comprehensive QA report will summarize test execution results, identified defects, limitations, and recommendations.
 
 ---
-**Project:** CampusPe Software Testing Internship Assignment  
-**Submission:** December 2026
